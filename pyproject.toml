@@ -1,0 +1,36 @@
+[build-system]
+requires = ["scikit-build-core>=0.11.6"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "libtguy_py"
+version = "0.1.0"
+description = "Modern Python bindings for libtguy with bundled native wheels."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Unlicense" }
+authors = [{ name = "Wirtos" }]
+keywords = ["animation", "bindings", "ctypes", "libtguy", "terminal"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: Public Domain",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: C",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/Wirtos/libtguy_py"
+Repository = "https://github.com/Wirtos/libtguy_py"
+Upstream = "https://github.com/Wirtos/libtguy"
+
+[tool.scikit-build]
+cmake.version = ">=3.23"
+build-dir = "build/{wheel_tag}"
+install.components = ["python"]
+wheel.py-api = "py3"
