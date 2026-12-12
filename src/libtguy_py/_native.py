@@ -90,6 +90,8 @@ tguy_get_version = libtguy.tguy_get_version
 tguy_get_version.restype = c_uint
 tguy_get_version.argtypes = ()
 
+def to_ver(major, minor, patch): return (major << 16) | (minor << 8) | patch
+
 tguy_version = tguy_get_version()
-if tguy_get_version() < 18000:
-    raise ValueError("Expected libtguy 0.18")
+if tguy_get_version() < to_ver(0,20,0):
+    raise ValueError("Expected libtguy 0.20")

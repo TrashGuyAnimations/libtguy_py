@@ -10,7 +10,7 @@ include(FetchContent)
 FetchContent_Declare(
     TGuy
     GIT_REPOSITORY https://github.com/Wirtos/libtguy
-    GIT_TAG 0.18.1
+    GIT_TAG v0.20.0
 )
 FetchContent_MakeAvailable(TGuy)
 

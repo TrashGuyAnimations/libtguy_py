@@ -4,7 +4,7 @@ build-backend = "scikit_build_core.build"
 
 [project]
 name = "libtguy_py"
-version = "0.1.0"
+version = "0.1.1"
 description = "Modern Python bindings for libtguy with bundled native wheels."
 readme = "README.md"
 requires-python = ">=3.9"
